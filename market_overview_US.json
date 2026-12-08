@@ -1,59 +1,59 @@
 {
   "market": "US",
-  "date": "2026-12-07",
-  "generated_at": "2026-12-08 06:06:05",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-09 06:05:55",
   "overview": [
     {
       "tier": "100亿以上",
       "total": 2,
       "strong_count": 2,
       "strong_ratio": 100.0,
-      "avg_drawdown": -20.4,
+      "avg_drawdown": -20.3,
       "count_10": 1,
       "count_20": 1,
       "count_30": 1,
-      "avg_daily_change": -2.85,
-      "avg_roc_5": -1.53,
-      "avg_roc_20": 0.17
+      "avg_daily_change": -0.3,
+      "avg_roc_5": -4.13,
+      "avg_roc_20": -4.16
     },
     {
       "tier": "50-100亿",
       "total": 2,
       "strong_count": 2,
       "strong_ratio": 100.0,
-      "avg_drawdown": -31.9,
-      "count_10": 2,
-      "count_20": 2,
+      "avg_drawdown": -19.9,
+      "count_10": 1,
+      "count_20": 1,
       "count_30": 1,
-      "avg_daily_change": -4.95,
-      "avg_roc_5": -3.26,
-      "avg_roc_20": -6.88
+      "avg_daily_change": -0.35,
+      "avg_roc_5": -5.41,
+      "avg_roc_20": -10.22
     },
     {
       "tier": "10-50亿",
-      "total": 55,
-      "strong_count": 55,
+      "total": 53,
+      "strong_count": 53,
       "strong_ratio": 100.0,
-      "avg_drawdown": -15.9,
+      "avg_drawdown": -15.8,
       "count_10": 25,
-      "count_20": 18,
-      "count_30": 12,
-      "avg_daily_change": -0.93,
-      "avg_roc_5": 2.09,
-      "avg_roc_20": 6.84
+      "count_20": 19,
+      "count_30": 13,
+      "avg_daily_change": 1.21,
+      "avg_roc_5": 1.5,
+      "avg_roc_20": 4.15
     },
     {
       "tier": "10亿以下",
-      "total": 616,
-      "strong_count": 616,
+      "total": 597,
+      "strong_count": 597,
       "strong_ratio": 100.0,
-      "avg_drawdown": -10.3,
-      "count_10": 209,
-      "count_20": 94,
-      "count_30": 51,
-      "avg_daily_change": -1.29,
-      "avg_roc_5": 0.97,
-      "avg_roc_20": 3.58
+      "avg_drawdown": -9.8,
+      "count_10": 199,
+      "count_20": 80,
+      "count_30": 43,
+      "avg_daily_change": 0.04,
+      "avg_roc_5": 0.31,
+      "avg_roc_20": 2.05
     }
   ]
 }
