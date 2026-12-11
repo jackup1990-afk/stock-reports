@@ -1,59 +1,59 @@
 {
   "market": "US",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-11 06:05:50",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12 06:05:58",
   "overview": [
     {
       "tier": "100亿以上",
       "total": 3,
       "strong_count": 3,
       "strong_ratio": 100.0,
-      "avg_drawdown": -25.8,
+      "avg_drawdown": -24.0,
       "count_10": 2,
       "count_20": 2,
       "count_30": 2,
-      "avg_daily_change": -4.67,
-      "avg_roc_5": -8.41,
-      "avg_roc_20": -14.27
+      "avg_daily_change": 2.97,
+      "avg_roc_5": -1.62,
+      "avg_roc_20": -12.66
     },
     {
       "tier": "50-100亿",
-      "total": 1,
-      "strong_count": 1,
+      "total": 3,
+      "strong_count": 3,
       "strong_ratio": 100.0,
-      "avg_drawdown": -34.1,
-      "count_10": 1,
-      "count_20": 1,
+      "avg_drawdown": -29.7,
+      "count_10": 3,
+      "count_20": 2,
       "count_30": 1,
-      "avg_daily_change": 15.1,
-      "avg_roc_5": 41.12,
-      "avg_roc_20": 20.94
+      "avg_daily_change": -7.67,
+      "avg_roc_5": -8.09,
+      "avg_roc_20": -2.6
     },
     {
       "tier": "10-50亿",
-      "total": 48,
-      "strong_count": 48,
+      "total": 60,
+      "strong_count": 60,
       "strong_ratio": 100.0,
-      "avg_drawdown": -17.6,
-      "count_10": 26,
-      "count_20": 16,
-      "count_30": 11,
-      "avg_daily_change": -3.4,
-      "avg_roc_5": -3.78,
-      "avg_roc_20": -1.43
+      "avg_drawdown": -17.7,
+      "count_10": 34,
+      "count_20": 20,
+      "count_30": 12,
+      "avg_daily_change": -0.3,
+      "avg_roc_5": -3.21,
+      "avg_roc_20": -1.82
     },
     {
       "tier": "10亿以下",
-      "total": 528,
-      "strong_count": 528,
+      "total": 527,
+      "strong_count": 527,
       "strong_ratio": 100.0,
-      "avg_drawdown": -12.5,
-      "count_10": 219,
-      "count_20": 93,
-      "count_30": 48,
-      "avg_daily_change": -2.67,
-      "avg_roc_5": -3.41,
-      "avg_roc_20": -1.11
+      "avg_drawdown": -13.1,
+      "count_10": 225,
+      "count_20": 109,
+      "count_30": 59,
+      "avg_daily_change": -0.33,
+      "avg_roc_5": -3.85,
+      "avg_roc_20": -1.4
     }
   ]
 }
