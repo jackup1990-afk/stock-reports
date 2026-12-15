@@ -1,59 +1,59 @@
 {
   "market": "US",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-15 06:06:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-16 06:05:39",
   "overview": [
     {
       "tier": "100亿以上",
       "total": 2,
       "strong_count": 2,
       "strong_ratio": 100.0,
-      "avg_drawdown": -19.9,
+      "avg_drawdown": -20.4,
       "count_10": 1,
       "count_20": 1,
       "count_30": 1,
-      "avg_daily_change": -2.05,
-      "avg_roc_5": 2.13,
-      "avg_roc_20": -5.8
+      "avg_daily_change": -0.5,
+      "avg_roc_5": 2.15,
+      "avg_roc_20": -1.87
     },
     {
       "tier": "50-100亿",
-      "total": 1,
-      "strong_count": 1,
+      "total": 2,
+      "strong_count": 2,
       "strong_ratio": 100.0,
-      "avg_drawdown": -37.1,
+      "avg_drawdown": -21.7,
       "count_10": 1,
       "count_20": 1,
       "count_30": 1,
-      "avg_daily_change": -2.8,
-      "avg_roc_5": -4.71,
-      "avg_roc_20": -23.51
+      "avg_daily_change": 0.4,
+      "avg_roc_5": -2.03,
+      "avg_roc_20": -10.11
     },
     {
       "tier": "10-50亿",
-      "total": 55,
-      "strong_count": 55,
+      "total": 46,
+      "strong_count": 46,
       "strong_ratio": 100.0,
-      "avg_drawdown": -17.7,
-      "count_10": 30,
-      "count_20": 18,
-      "count_30": 12,
-      "avg_daily_change": -0.58,
-      "avg_roc_5": -3.21,
-      "avg_roc_20": -3.07
+      "avg_drawdown": -18.6,
+      "count_10": 25,
+      "count_20": 16,
+      "count_30": 11,
+      "avg_daily_change": -1.04,
+      "avg_roc_5": -4.66,
+      "avg_roc_20": -1.47
     },
     {
       "tier": "10亿以下",
-      "total": 506,
-      "strong_count": 506,
+      "total": 479,
+      "strong_count": 479,
       "strong_ratio": 100.0,
-      "avg_drawdown": -13.5,
-      "count_10": 224,
+      "avg_drawdown": -14.6,
+      "count_10": 238,
       "count_20": 113,
-      "count_30": 56,
-      "avg_daily_change": -0.88,
-      "avg_roc_5": -3.45,
-      "avg_roc_20": -1.53
+      "count_30": 60,
+      "avg_daily_change": -1.08,
+      "avg_roc_5": -4.41,
+      "avg_roc_20": -1.39
     }
   ]
 }
