@@ -1,7 +1,7 @@
 {
   "market": "HK",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14 16:22:52",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 16:22:53",
   "overview": [
     {
       "tier": "100亿以上",
@@ -34,26 +34,26 @@
       "total": 4,
       "strong_count": 4,
       "strong_ratio": 100.0,
-      "avg_drawdown": -32.9,
+      "avg_drawdown": -32.0,
       "count_10": 2,
       "count_20": 2,
       "count_30": 2,
-      "avg_daily_change": 0.47,
-      "avg_roc_5": -4.23,
-      "avg_roc_20": -2.68
+      "avg_daily_change": 1.05,
+      "avg_roc_5": -3.57,
+      "avg_roc_20": -1.23
     },
     {
       "tier": "10亿以下",
-      "total": 59,
-      "strong_count": 59,
+      "total": 53,
+      "strong_count": 53,
       "strong_ratio": 100.0,
-      "avg_drawdown": -14.2,
-      "count_10": 30,
-      "count_20": 15,
-      "count_30": 9,
-      "avg_daily_change": 0.22,
-      "avg_roc_5": 0.48,
-      "avg_roc_20": -0.54
+      "avg_drawdown": -14.3,
+      "count_10": 28,
+      "count_20": 11,
+      "count_30": 7,
+      "avg_daily_change": -0.54,
+      "avg_roc_5": -1.26,
+      "avg_roc_20": 0.26
     }
   ]
 }
