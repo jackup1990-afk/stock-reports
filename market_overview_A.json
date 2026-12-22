@@ -1,7 +1,7 @@
 {
   "market": "A",
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 15:14:44",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 15:14:15",
   "overview": [
     {
       "tier": "100亿以上",
@@ -18,42 +18,42 @@
     },
     {
       "tier": "50-100亿",
-      "total": 2,
-      "strong_count": 2,
+      "total": 4,
+      "strong_count": 4,
       "strong_ratio": 100.0,
-      "avg_drawdown": -0.3,
-      "count_10": 0,
-      "count_20": 0,
-      "count_30": 0,
-      "avg_daily_change": 5.15,
-      "avg_roc_5": 14.2,
-      "avg_roc_20": 84.25
+      "avg_drawdown": -31.8,
+      "count_10": 3,
+      "count_20": 3,
+      "count_30": 2,
+      "avg_daily_change": -8.1,
+      "avg_roc_5": -1.43,
+      "avg_roc_20": 41.12
     },
     {
       "tier": "10-50亿",
-      "total": 124,
-      "strong_count": 124,
+      "total": 133,
+      "strong_count": 133,
       "strong_ratio": 100.0,
-      "avg_drawdown": -20.6,
-      "count_10": 79,
-      "count_20": 58,
-      "count_30": 39,
-      "avg_daily_change": 2.6,
-      "avg_roc_5": 3.79,
-      "avg_roc_20": 21.21
+      "avg_drawdown": -22.5,
+      "count_10": 85,
+      "count_20": 64,
+      "count_30": 48,
+      "avg_daily_change": -2.42,
+      "avg_roc_5": 0.92,
+      "avg_roc_20": 15.3
     },
     {
       "tier": "10亿以下",
-      "total": 604,
-      "strong_count": 604,
+      "total": 544,
+      "strong_count": 544,
       "strong_ratio": 100.0,
-      "avg_drawdown": -20.1,
-      "count_10": 391,
-      "count_20": 279,
-      "count_30": 164,
-      "avg_daily_change": 1.88,
-      "avg_roc_5": 1.52,
-      "avg_roc_20": 12.66
+      "avg_drawdown": -20.3,
+      "count_10": 342,
+      "count_20": 246,
+      "count_30": 151,
+      "avg_daily_change": -1.8,
+      "avg_roc_5": -0.89,
+      "avg_roc_20": 8.87
     }
   ]
 }
