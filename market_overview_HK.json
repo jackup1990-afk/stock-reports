@@ -1,7 +1,7 @@
 {
   "market": "HK",
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 16:23:04",
+  "generated_at": "2026-12-25 16:22:46",
   "overview": [
     {
       "tier": "100亿以上",
@@ -44,16 +44,16 @@
     },
     {
       "tier": "10亿以下",
-      "total": 64,
-      "strong_count": 64,
+      "total": 63,
+      "strong_count": 63,
       "strong_ratio": 100.0,
       "avg_drawdown": -11.5,
-      "count_10": 23,
+      "count_10": 22,
       "count_20": 11,
       "count_30": 8,
-      "avg_daily_change": 0.89,
-      "avg_roc_5": 3.76,
-      "avg_roc_20": 8.26
+      "avg_daily_change": 1.0,
+      "avg_roc_5": 3.8,
+      "avg_roc_20": 7.93
     }
   ]
 }
