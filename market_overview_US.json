@@ -1,7 +1,7 @@
 {
   "market": "US",
   "date": "2026-12-24",
-  "generated_at": "2026-12-25 06:06:02",
+  "generated_at": "2026-12-26 06:05:44",
   "overview": [
     {
       "tier": "100亿以上",
@@ -44,15 +44,15 @@
     },
     {
       "tier": "10亿以下",
-      "total": 379,
-      "strong_count": 379,
+      "total": 376,
+      "strong_count": 376,
       "strong_ratio": 100.0,
-      "avg_drawdown": -9.5,
-      "count_10": 122,
+      "avg_drawdown": -9.6,
+      "count_10": 121,
       "count_20": 55,
       "count_30": 28,
       "avg_daily_change": 0.47,
-      "avg_roc_5": 2.62,
+      "avg_roc_5": 2.33,
       "avg_roc_20": 5.74
     }
   ]
