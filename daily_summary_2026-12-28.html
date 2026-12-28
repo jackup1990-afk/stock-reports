@@ -241,11 +241,11 @@
 <body>
     <div class="header">
         <h1>每日速看</h1>
-        <div class="meta">数据日期: 2026-12-28 | 生成: 2026-12-28 16:23</div>
+        <div class="meta">数据日期: 2026-12-28 | 生成: 2026-12-29 06:10</div>
     </div>
 
     <div class="tab-bar">
-        <button class="tab-btn active" onclick="switchTab(0)">A股 + ETF</button><button class="tab-btn " onclick="switchTab(1)">港股</button><button class="tab-btn " onclick="switchTab(2)">动量策略</button>
+        <button class="tab-btn active" onclick="switchTab(0)">A股 + ETF</button><button class="tab-btn " onclick="switchTab(1)">港股</button><button class="tab-btn " onclick="switchTab(2)">美股</button><button class="tab-btn " onclick="switchTab(3)">动量策略</button>
     </div>
 
     <div class="tab-panel active" id="tab-0"><div class="market-summary">
@@ -1530,6 +1530,949 @@
         </tr></tbody>
     </table></div>
     </div></div><div class="tab-panel " id="tab-2"><div class="market-summary">
+        <div class="ms-item"><span class="ms-label">美股</span><span class="ms-val down">-0.07%</span><span class="ms-sub">728涨/841跌</span></div>
+        <div class="ms-item"><span class="ms-label">标的数</span><span class="ms-val">1715</span></div>
+        <div class="ms-item"><span class="ms-label">成交额</span><span class="ms-val">5402.2亿</span></div>
+    </div><div class="commentary-box">
+        <div class="commentary-title">🎯 一针见血</div>
+        <div style="display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #f0f0f0;"><span style="font-size:14px;">📊</span><span style="color:#22c55e;font-size:12px;line-height:1.5;">SPY跌-0.2%，小幅回调。</span></div><div style="display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #f0f0f0;"><span style="font-size:14px;">📈</span><span style="color:#f59e0b;font-size:12px;line-height:1.5;">逆势异动：USA Rare Earth Inc(+13.1%)、英特尔(+2.4%)、阿斯麦(+4.3%)。</span></div>
+    </div><div class="section ">
+        <div class="section-title">ETF方向指标</div>
+        <div class="section-body"><div style="margin-bottom:14px;"><div style="font-size:13px;font-weight:600;color:#555;margin-bottom:8px;">📊 大盘指数</div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;"><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">DIA</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">道琼斯工业平均指数ETF</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.10%</div>
+            <div style="height:3px;background:#22c55e;width:2.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">SPY</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">标普500ETF-SPD</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.20%</div>
+            <div style="height:3px;background:#22c55e;width:4.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">VOO</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">标普500ETF-Van</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.20%</div>
+            <div style="height:3px;background:#22c55e;width:4.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">IVV</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">标普500ETF-iSh</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.20%</div>
+            <div style="height:3px;background:#22c55e;width:4.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">QQQ</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">纳指100ETF-Inv</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.30%</div>
+            <div style="height:3px;background:#22c55e;width:6.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">IWM</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">罗素2000ETF-iS</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.30%</div>
+            <div style="height:3px;background:#22c55e;width:6.0%;border-radius:2px;margin-top:4px;"></div>
+        </div></div></div><div style="margin-bottom:14px;"><div style="font-size:13px;font-weight:600;color:#555;margin-bottom:8px;">🏭 行业板块</div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;"><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">SOXL</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">三倍做多半导体ETF-D</div>
+            <div style="font-size:16px;font-weight:700;" class="up">+2.20%</div>
+            <div style="height:3px;background:#ef4444;width:44.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">SMH</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">半导体指数ETF-Van</div>
+            <div style="font-size:16px;font-weight:700;" class="up">+0.70%</div>
+            <div style="height:3px;background:#ef4444;width:14.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">XLE</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">能源指数ETF-SPDR</div>
+            <div style="font-size:16px;font-weight:700;" class="up">+0.40%</div>
+            <div style="height:3px;background:#ef4444;width:8.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">XLK</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">科技行业精选指数ETF-</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.10%</div>
+            <div style="height:3px;background:#22c55e;width:2.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">XLV</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">医疗保健精选行业指数ET</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.10%</div>
+            <div style="height:3px;background:#22c55e;width:2.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">XLF</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">金融行业ETF-SPDR</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-0.20%</div>
+            <div style="height:3px;background:#22c55e;width:4.0%;border-radius:2px;margin-top:4px;"></div>
+        </div></div></div><div style="margin-bottom:14px;"><div style="font-size:13px;font-weight:600;color:#555;margin-bottom:8px;">💎 另类资产</div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;"><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">TLT</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">20+年以上美国国债ET</div>
+            <div style="font-size:16px;font-weight:700;" class="flat">+0.00%</div>
+            <div style="height:3px;background:#ccc;width:0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">GLD</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">黄金ETF-SPDR</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-1.00%</div>
+            <div style="height:3px;background:#22c55e;width:20.0%;border-radius:2px;margin-top:4px;"></div>
+        </div><div style="background:#fff;border:1px solid #e8e8e8;border-radius:8px;padding:10px;text-align:center;">
+            <div style="font-size:12px;font-weight:800;letter-spacing:1px;">BITO</div>
+            <div style="font-size:11px;color:#888;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">比特币期货ETF-Pro</div>
+            <div style="font-size:16px;font-weight:700;" class="down">-1.90%</div>
+            <div style="height:3px;background:#22c55e;width:38.0%;border-radius:2px;margin-top:4px;"></div>
+        </div></div></div></div>
+    </div><div class="section ">
+        <div class="section-title">逆势异动</div>
+        <div class="section-body"><table>
+        <thead><tr><th>名称</th><th>今日</th><th>ROC20</th><th>信号</th><th>操作</th><th>成交额</th></tr></thead>
+        <tbody><tr>
+            <td class="name-cell">USA Rare Earth Inc</td>
+            <td class="num up">+13.10%</td>
+            <td class="num">+2.8%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">9.7亿</td>
+        </tr><tr>
+            <td class="name-cell">英特尔</td>
+            <td class="num up">+2.40%</td>
+            <td class="num">+1.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">40.5亿</td>
+        </tr><tr>
+            <td class="name-cell">阿斯麦</td>
+            <td class="num up">+4.30%</td>
+            <td class="num">+5.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">20.8亿</td>
+        </tr><tr>
+            <td class="name-cell">博通</td>
+            <td class="num up">+1.40%</td>
+            <td class="num">+29.4%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">63.5亿</td>
+        </tr><tr>
+            <td class="name-cell">Critical Metals Corp</td>
+            <td class="num up">+19.40%</td>
+            <td class="num">-56.7%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">3.7亿</td>
+        </tr><tr>
+            <td class="name-cell">拉姆研究</td>
+            <td class="num up">+3.80%</td>
+            <td class="num">-3.5%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">17.3亿</td>
+        </tr><tr>
+            <td class="name-cell">超威半导体</td>
+            <td class="num up">+0.60%</td>
+            <td class="num">+14.0%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">69.9亿</td>
+        </tr><tr>
+            <td class="name-cell">应用材料</td>
+            <td class="num up">+2.20%</td>
+            <td class="num">-5.6%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">18.8亿</td>
+        </tr><tr>
+            <td class="name-cell">CoreWeave Inc-A</td>
+            <td class="num up">+1.30%</td>
+            <td class="num">+30.9%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">18.9亿</td>
+        </tr><tr>
+            <td class="name-cell">雪佛龙</td>
+            <td class="num up">+1.70%</td>
+            <td class="num">+0.4%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">13.1亿</td>
+        </tr><tr>
+            <td class="name-cell">泰瑞达</td>
+            <td class="num up">+3.50%</td>
+            <td class="num">+2.3%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">5.8亿</td>
+        </tr><tr>
+            <td class="name-cell">科磊</td>
+            <td class="num up">+2.30%</td>
+            <td class="num">+0.6%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">8.3亿</td>
+        </tr><tr>
+            <td class="name-cell">闪迪</td>
+            <td class="num up">+0.30%</td>
+            <td class="num">+2.7%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">62.6亿</td>
+        </tr><tr>
+            <td class="name-cell">联合健康</td>
+            <td class="num up">+1.40%</td>
+            <td class="num">+1.1%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">12.6亿</td>
+        </tr><tr>
+            <td class="name-cell">塔吉特</td>
+            <td class="num up">+2.70%</td>
+            <td class="num">-5.7%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">6.4亿</td>
+        </tr><tr>
+            <td class="name-cell">MP Materials Corp-A</td>
+            <td class="num up">+1.30%</td>
+            <td class="num">+17.5%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">13.0亿</td>
+        </tr><tr>
+            <td class="name-cell">美元树</td>
+            <td class="num up">+4.30%</td>
+            <td class="num">+3.4%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">3.9亿</td>
+        </tr><tr>
+            <td class="name-cell">IREN Ltd</td>
+            <td class="num up">+1.70%</td>
+            <td class="num">+2.6%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.4亿</td>
+        </tr><tr>
+            <td class="name-cell">希捷科技</td>
+            <td class="num up">+0.90%</td>
+            <td class="num">+19.0%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">16.7亿</td>
+        </tr><tr>
+            <td class="name-cell">Cipher Mining Inc</td>
+            <td class="num up">+5.70%</td>
+            <td class="num">+28.2%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.6亿</td>
+        </tr></tbody>
+    </table></div>
+    </div><div class="section ">
+        <div class="section-title">美股 ETF TOP50</div>
+        <div class="section-body"><table>
+        <thead><tr><th>名称</th><th>今日</th><th>ROC20</th><th>信号</th><th>操作</th><th>成交额</th></tr></thead>
+        <tbody><tr>
+            <td class="name-cell">三倍做多半导体ETF-Direxion</td>
+            <td class="num up">+2.20%</td>
+            <td class="num">+8.4%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">61.3亿</td>
+        </tr><tr>
+            <td class="name-cell">三倍做空半导体ETF-Direxion</td>
+            <td class="num down">-2.20%</td>
+            <td class="num">-31.7%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">31.8亿</td>
+        </tr><tr>
+            <td class="name-cell">纳指100ETF-Invesco QQQ Trust</td>
+            <td class="num down">-0.30%</td>
+            <td class="num">+4.3%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">184.4亿</td>
+        </tr><tr>
+            <td class="name-cell">标普500ETF-SPDR</td>
+            <td class="num down">-0.20%</td>
+            <td class="num">+1.4%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">276.4亿</td>
+        </tr><tr>
+            <td class="name-cell">美国天然气ETF</td>
+            <td class="num down">-11.50%</td>
+            <td class="num">-8.8%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">4.7亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做多彭博天然气ETF-ProShares</td>
+            <td class="num down">-11.30%</td>
+            <td class="num">-8.9%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.8亿</td>
+        </tr><tr>
+            <td class="name-cell">三倍做多纳指ETF-ProShares</td>
+            <td class="num down">-0.90%</td>
+            <td class="num">+10.6%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">28.7亿</td>
+        </tr><tr>
+            <td class="name-cell">比特币ETF-iShares</td>
+            <td class="num down">-2.10%</td>
+            <td class="num">-18.7%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">10.1亿</td>
+        </tr><tr>
+            <td class="name-cell">半导体指数ETF-VanEck</td>
+            <td class="num up">+0.70%</td>
+            <td class="num">+2.7%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">28.3亿</td>
+        </tr><tr>
+            <td class="name-cell">黄金ETF-SPDR</td>
+            <td class="num down">-1.00%</td>
+            <td class="num">-1.6%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">19.1亿</td>
+        </tr><tr>
+            <td class="name-cell">半导体ETF-iShares</td>
+            <td class="num up">+0.60%</td>
+            <td class="num">+6.4%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">30.6亿</td>
+        </tr><tr>
+            <td class="name-cell">韩国ETF-iShares MSCI</td>
+            <td class="num down">-1.40%</td>
+            <td class="num">-8.0%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">10.6亿</td>
+        </tr><tr>
+            <td class="name-cell">黄金矿业ETF-VanEck</td>
+            <td class="num down">-1.40%</td>
+            <td class="num">-3.2%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.2亿</td>
+        </tr><tr>
+            <td class="name-cell">三倍做空纳指ETF-ProShares</td>
+            <td class="num up">+1.00%</td>
+            <td class="num">-16.0%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">12.4亿</td>
+        </tr><tr>
+            <td class="name-cell">Direxion Daily South Korea Bull 3X Shares</td>
+            <td class="num down">-4.20%</td>
+            <td class="num">+5.5%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.9亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做多MU ETF-Direxion</td>
+            <td class="num down">-4.00%</td>
+            <td class="num">+19.7%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.9亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做空彭博天然气ETF-ProShares</td>
+            <td class="num up">+14.20%</td>
+            <td class="num">+12.6%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">7924万</td>
+        </tr><tr>
+            <td class="name-cell">标普生物科技ETF-SPDR</td>
+            <td class="num down">-1.20%</td>
+            <td class="num">-2.0%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.3亿</td>
+        </tr><tr>
+            <td class="name-cell">Roundhill Memory ETF</td>
+            <td class="num down">-1.00%</td>
+            <td class="num">+6.4%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">10.8亿</td>
+        </tr><tr>
+            <td class="name-cell">罗素2000ETF-iShares</td>
+            <td class="num down">-0.30%</td>
+            <td class="num">-2.4%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">34.3亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做多TSLA ETF-Direxion</td>
+            <td class="num down">-3.90%</td>
+            <td class="num">-10.2%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">2.4亿</td>
+        </tr><tr>
+            <td class="name-cell">中国海外互联网ETF-KraneShares</td>
+            <td class="num down">-2.30%</td>
+            <td class="num">-0.3%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">4.0亿</td>
+        </tr><tr>
+            <td class="name-cell">标普500ETF-Vanguard</td>
+            <td class="num down">-0.20%</td>
+            <td class="num">+1.4%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">42.3亿</td>
+        </tr><tr>
+            <td class="name-cell">白银ETF-iShares</td>
+            <td class="num down">-1.50%</td>
+            <td class="num">-4.3%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">5.0亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做多恐慌指数期货ETF</td>
+            <td class="num down">-7.40%</td>
+            <td class="num">-42.2%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9721万</td>
+        </tr><tr>
+            <td class="name-cell">1.5倍做多短期期货恐慌指数ETF-Proshares</td>
+            <td class="num down">-6.10%</td>
+            <td class="num">-31.8%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">1.2亿</td>
+        </tr><tr>
+            <td class="name-cell">中国大盘股ETF-iShares</td>
+            <td class="num down">-1.10%</td>
+            <td class="num">-1.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.5亿</td>
+        </tr><tr>
+            <td class="name-cell">富时成熟市场ETF-Vanguard</td>
+            <td class="num down">-0.50%</td>
+            <td class="num">-1.0%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">14.1亿</td>
+        </tr><tr>
+            <td class="name-cell">美国市政债ETF-iShares</td>
+            <td class="num up">+0.20%</td>
+            <td class="num">-1.9%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">34.7亿</td>
+        </tr><tr>
+            <td class="name-cell">标普500短期期货恐慌指数ETN-iPath</td>
+            <td class="num down">-3.40%</td>
+            <td class="num">-20.9%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.0亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做多MSTR ETF-T-Rex</td>
+            <td class="num down">-6.70%</td>
+            <td class="num">-45.6%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9972万</td>
+        </tr><tr>
+            <td class="name-cell">标普500ETF-iShares</td>
+            <td class="num down">-0.20%</td>
+            <td class="num">+1.3%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">32.0亿</td>
+        </tr><tr>
+            <td class="name-cell">核心MSCI新兴市场ETF-iShares</td>
+            <td class="num down">-0.50%</td>
+            <td class="num">-2.4%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">12.6亿</td>
+        </tr><tr>
+            <td class="name-cell">三倍做多黄金矿业ETN-MicroSectors</td>
+            <td class="num down">-4.40%</td>
+            <td class="num">-10.8%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">1.3亿</td>
+        </tr><tr>
+            <td class="name-cell">欧澳远东指数ETF-iShares</td>
+            <td class="num down">-0.40%</td>
+            <td class="num">-0.3%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">13.5亿</td>
+        </tr><tr>
+            <td class="name-cell">新兴市场ETF-iShares</td>
+            <td class="num down">-0.60%</td>
+            <td class="num">-2.3%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.0亿</td>
+        </tr><tr>
+            <td class="name-cell">领航免税债券指数ETF</td>
+            <td class="num up">+0.20%</td>
+            <td class="num">-2.3%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">26.0亿</td>
+        </tr><tr>
+            <td class="name-cell">通讯服务行业精选指数ETF-SPDR</td>
+            <td class="num down">-0.90%</td>
+            <td class="num">+8.9%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">5.5亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍做空MSTR ETF-T-Rex</td>
+            <td class="num up">+6.40%</td>
+            <td class="num">+28.2%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">7639万</td>
+        </tr><tr>
+            <td class="name-cell">罗素1000成长指数ETF-iShares</td>
+            <td class="num down">-0.40%</td>
+            <td class="num">+4.1%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">12.2亿</td>
+        </tr><tr>
+            <td class="name-cell">State Street® SPDR® S&P® Global Natural Resources ETF</td>
+            <td class="num up">+0.90%</td>
+            <td class="num">-6.5%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">4.9亿</td>
+        </tr><tr>
+            <td class="name-cell">能源指数ETF-SPDR</td>
+            <td class="num up">+0.40%</td>
+            <td class="num">+1.0%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">10.8亿</td>
+        </tr><tr>
+            <td class="name-cell">iShares安硕核心MSCI EAFE ETF</td>
+            <td class="num down">-0.40%</td>
+            <td class="num">-0.3%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">10.3亿</td>
+        </tr><tr>
+            <td class="name-cell">小型黄金矿业ETF-VanEck</td>
+            <td class="num down">-1.80%</td>
+            <td class="num">-2.0%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.3亿</td>
+        </tr><tr>
+            <td class="name-cell">富时新兴市场ETF-Vanguard</td>
+            <td class="num down">-0.40%</td>
+            <td class="num">-3.3%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.7亿</td>
+        </tr><tr>
+            <td class="name-cell">黄金信托ETF-iShares</td>
+            <td class="num down">-1.00%</td>
+            <td class="num">-1.5%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">3.7亿</td>
+        </tr><tr>
+            <td class="name-cell">比特币ETF-Fidelity</td>
+            <td class="num down">-2.00%</td>
+            <td class="num">-18.7%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">1.7亿</td>
+        </tr><tr>
+            <td class="name-cell">全世界股票ETF-Vanguard</td>
+            <td class="num down">-0.50%</td>
+            <td class="num">-1.8%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.9亿</td>
+        </tr><tr>
+            <td class="name-cell">2倍比特币期货ETF-Volatility Shares</td>
+            <td class="num down">-3.90%</td>
+            <td class="num">-37.2%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">8661万</td>
+        </tr><tr>
+            <td class="name-cell">比特币期货ETF-ProShares</td>
+            <td class="num down">-1.90%</td>
+            <td class="num">-19.2%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">1.8亿</td>
+        </tr></tbody>
+    </table></div>
+    </div><div class="section ">
+        <div class="section-title">美股个股 TOP50</div>
+        <div class="section-body"><table>
+        <thead><tr><th>名称</th><th>今日</th><th>ROC20</th><th>信号</th><th>操作</th><th>成交额</th></tr></thead>
+        <tbody><tr>
+            <td class="name-cell">美光科技</td>
+            <td class="num down">-1.80%</td>
+            <td class="num">+15.4%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">178.0亿</td>
+        </tr><tr>
+            <td class="name-cell">特斯拉</td>
+            <td class="num down">-2.00%</td>
+            <td class="num">-3.5%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">83.6亿</td>
+        </tr><tr>
+            <td class="name-cell">Moderna Inc</td>
+            <td class="num down">-6.40%</td>
+            <td class="num">+2.7%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">20.4亿</td>
+        </tr><tr>
+            <td class="name-cell">USA Rare Earth Inc</td>
+            <td class="num up">+13.10%</td>
+            <td class="num">+2.8%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">9.7亿</td>
+        </tr><tr>
+            <td class="name-cell">英特尔</td>
+            <td class="num up">+2.40%</td>
+            <td class="num">+1.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">40.5亿</td>
+        </tr><tr>
+            <td class="name-cell">阿斯麦</td>
+            <td class="num up">+4.30%</td>
+            <td class="num">+5.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">20.8亿</td>
+        </tr><tr>
+            <td class="name-cell">博通</td>
+            <td class="num up">+1.40%</td>
+            <td class="num">+29.4%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">63.5亿</td>
+        </tr><tr>
+            <td class="name-cell">Critical Metals Corp</td>
+            <td class="num up">+19.40%</td>
+            <td class="num">-56.7%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">3.7亿</td>
+        </tr><tr>
+            <td class="name-cell">Meta Platforms Inc-A</td>
+            <td class="num down">-1.10%</td>
+            <td class="num">+15.9%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">63.3亿</td>
+        </tr><tr>
+            <td class="name-cell">拉姆研究</td>
+            <td class="num up">+3.80%</td>
+            <td class="num">-3.5%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">17.3亿</td>
+        </tr><tr>
+            <td class="name-cell">Strategy Inc-A</td>
+            <td class="num down">-3.50%</td>
+            <td class="num">-22.1%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">16.4亿</td>
+        </tr><tr>
+            <td class="name-cell">戴尔科技</td>
+            <td class="num down">-3.30%</td>
+            <td class="num">+12.8%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">15.3亿</td>
+        </tr><tr>
+            <td class="name-cell">苹果</td>
+            <td class="num down">-0.60%</td>
+            <td class="num">-4.1%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">79.0亿</td>
+        </tr><tr>
+            <td class="name-cell">谷歌-A</td>
+            <td class="num down">-0.90%</td>
+            <td class="num">+5.5%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">49.0亿</td>
+        </tr><tr>
+            <td class="name-cell">施乐</td>
+            <td class="num up">+35.10%</td>
+            <td class="num">-30.3%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">1.2亿</td>
+        </tr><tr>
+            <td class="name-cell">谷歌-C</td>
+            <td class="num down">-1.20%</td>
+            <td class="num">+4.9%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">36.3亿</td>
+        </tr><tr>
+            <td class="name-cell">超威半导体</td>
+            <td class="num up">+0.60%</td>
+            <td class="num">+14.0%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">69.9亿</td>
+        </tr><tr>
+            <td class="name-cell">应用材料</td>
+            <td class="num up">+2.20%</td>
+            <td class="num">-5.6%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">18.8亿</td>
+        </tr><tr>
+            <td class="name-cell">甲骨文</td>
+            <td class="num down">-1.90%</td>
+            <td class="num">+9.9%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">18.1亿</td>
+        </tr><tr>
+            <td class="name-cell">Shopify Inc-A</td>
+            <td class="num down">-2.70%</td>
+            <td class="num">+23.5%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">12.7亿</td>
+        </tr><tr>
+            <td class="name-cell">Robinhood Markets Inc-A</td>
+            <td class="num down">-3.70%</td>
+            <td class="num">+8.7%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">8.4亿</td>
+        </tr><tr>
+            <td class="name-cell">微软</td>
+            <td class="num down">-0.60%</td>
+            <td class="num">-5.9%</td>
+            <td><span class="badge" style="background:#22c55e">趋势终结</span></td>
+            <td><span class="badge" style="background:#22c55e">清仓</span></td>
+            <td class="num">51.1亿</td>
+        </tr><tr>
+            <td class="name-cell">IonQ Inc</td>
+            <td class="num down">-4.70%</td>
+            <td class="num">+18.4%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.3亿</td>
+        </tr><tr>
+            <td class="name-cell">Rocket Lab Corp</td>
+            <td class="num down">-4.00%</td>
+            <td class="num">+6.5%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.9亿</td>
+        </tr><tr>
+            <td class="name-cell">奈飞</td>
+            <td class="num down">-1.50%</td>
+            <td class="num">+6.0%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">17.1亿</td>
+        </tr><tr>
+            <td class="name-cell">CoreWeave Inc-A</td>
+            <td class="num up">+1.30%</td>
+            <td class="num">+30.9%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">18.9亿</td>
+        </tr><tr>
+            <td class="name-cell">Coinbase Global Inc-A</td>
+            <td class="num down">-3.60%</td>
+            <td class="num">-8.4%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.5亿</td>
+        </tr><tr>
+            <td class="name-cell">莱迪思半导体</td>
+            <td class="num down">-2.90%</td>
+            <td class="num">+73.8%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">8.0亿</td>
+        </tr><tr>
+            <td class="name-cell">雪佛龙</td>
+            <td class="num up">+1.70%</td>
+            <td class="num">+0.4%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">13.1亿</td>
+        </tr><tr>
+            <td class="name-cell">思科</td>
+            <td class="num down">-0.80%</td>
+            <td class="num">+36.2%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">27.8亿</td>
+        </tr><tr>
+            <td class="name-cell">泰瑞达</td>
+            <td class="num up">+3.50%</td>
+            <td class="num">+2.3%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">5.8亿</td>
+        </tr><tr>
+            <td class="name-cell">Coherent Corp</td>
+            <td class="num down">-2.10%</td>
+            <td class="num">+12.6%</td>
+            <td><span class="badge" style="background:#f59e0b">高位预警</span></td>
+            <td><span class="badge" style="background:#f59e0b">减仓</span></td>
+            <td class="num">9.4亿</td>
+        </tr><tr>
+            <td class="name-cell">科磊</td>
+            <td class="num up">+2.30%</td>
+            <td class="num">+0.6%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">8.3亿</td>
+        </tr><tr>
+            <td class="name-cell">AST SpaceMobile Inc-A</td>
+            <td class="num down">-4.80%</td>
+            <td class="num">-1.3%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">3.9亿</td>
+        </tr><tr>
+            <td class="name-cell">闪迪</td>
+            <td class="num up">+0.30%</td>
+            <td class="num">+2.7%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">62.6亿</td>
+        </tr><tr>
+            <td class="name-cell">联合健康</td>
+            <td class="num up">+1.40%</td>
+            <td class="num">+1.1%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">12.6亿</td>
+        </tr><tr>
+            <td class="name-cell">阿里巴巴</td>
+            <td class="num down">-2.40%</td>
+            <td class="num">-7.2%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">7.3亿</td>
+        </tr><tr>
+            <td class="name-cell">超微电脑</td>
+            <td class="num down">-3.40%</td>
+            <td class="num">+12.5%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">5.2亿</td>
+        </tr><tr>
+            <td class="name-cell">塔吉特</td>
+            <td class="num up">+2.70%</td>
+            <td class="num">-5.7%</td>
+            <td><span class="badge" style="background:#dc3545">趋势启动</span></td>
+            <td><span class="badge" style="background:#dc3545">开仓</span></td>
+            <td class="num">6.4亿</td>
+        </tr><tr>
+            <td class="name-cell">UWM Holdings Corp-A</td>
+            <td class="num down">-32.50%</td>
+            <td class="num">-62.6%</td>
+            <td><span class="badge" style="background:#22c55e">下跌未企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">5292万</td>
+        </tr><tr>
+            <td class="name-cell">MP Materials Corp-A</td>
+            <td class="num up">+1.30%</td>
+            <td class="num">+17.5%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">13.0亿</td>
+        </tr><tr>
+            <td class="name-cell">美元树</td>
+            <td class="num up">+4.30%</td>
+            <td class="num">+3.4%</td>
+            <td><span class="badge" style="background:#6b7280">趋势整理</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">3.9亿</td>
+        </tr><tr>
+            <td class="name-cell">Nebius Group NV-A</td>
+            <td class="num down">-1.40%</td>
+            <td class="num">+4.9%</td>
+            <td><span class="badge" style="background:#22c55e">持续下行</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">11.6亿</td>
+        </tr><tr>
+            <td class="name-cell">IREN Ltd</td>
+            <td class="num up">+1.70%</td>
+            <td class="num">+2.6%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">9.4亿</td>
+        </tr><tr>
+            <td class="name-cell">希捷科技</td>
+            <td class="num up">+0.90%</td>
+            <td class="num">+19.0%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">16.7亿</td>
+        </tr><tr>
+            <td class="name-cell">Applovin Corp-A</td>
+            <td class="num down">-1.30%</td>
+            <td class="num">+25.0%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">11.5亿</td>
+        </tr><tr>
+            <td class="name-cell">Cipher Mining Inc</td>
+            <td class="num up">+5.70%</td>
+            <td class="num">+28.2%</td>
+            <td><span class="badge" style="background:#6b7280">横盘无行情</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">2.6亿</td>
+        </tr><tr>
+            <td class="name-cell">Palantir Technologies Inc-A</td>
+            <td class="num down">-0.60%</td>
+            <td class="num">+20.1%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">24.3亿</td>
+        </tr><tr>
+            <td class="name-cell">皇家加勒比邮轮</td>
+            <td class="num down">-2.30%</td>
+            <td class="num">-4.1%</td>
+            <td><span class="badge" style="background:#6b7280">下跌已企稳</span></td>
+            <td><span class="badge" style="background:#6c757d">观望</span></td>
+            <td class="num">6.2亿</td>
+        </tr><tr>
+            <td class="name-cell">Reddit Inc-A</td>
+            <td class="num down">-2.80%</td>
+            <td class="num">+19.5%</td>
+            <td><span class="badge" style="background:#dc3545">强势主升</span></td>
+            <td><span class="badge" style="background:#17a2b8">持有</span></td>
+            <td class="num">4.8亿</td>
+        </tr></tbody>
+    </table></div>
+    </div></div><div class="tab-panel " id="tab-3"><div class="market-summary">
         <div class="ms-item"><span class="ms-label">港股买入</span><span class="ms-val ">0</span><span class="ms-sub">只</span></div>
         <div class="ms-item"><span class="ms-label">港股卖出</span><span class="ms-val ">0</span><span class="ms-sub">只</span></div>
         <div class="ms-item"><span class="ms-label">美股买入</span><span class="ms-val ">0</span><span class="ms-sub">只</span></div>
