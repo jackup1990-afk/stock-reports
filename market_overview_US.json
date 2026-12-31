@@ -1,59 +1,59 @@
 {
   "market": "US",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-31 06:05:48",
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01 06:05:47",
   "overview": [
     {
       "tier": "100亿以上",
       "total": 1,
       "strong_count": 1,
       "strong_ratio": 100.0,
-      "avg_drawdown": -35.8,
+      "avg_drawdown": -37.5,
       "count_10": 1,
       "count_20": 1,
       "count_30": 1,
-      "avg_daily_change": -2.0,
-      "avg_roc_5": -9.78,
-      "avg_roc_20": -4.56
+      "avg_daily_change": -2.6,
+      "avg_roc_5": -11.8,
+      "avg_roc_20": -5.49
     },
     {
       "tier": "50-100亿",
       "total": 4,
       "strong_count": 4,
       "strong_ratio": 100.0,
-      "avg_drawdown": -8.9,
+      "avg_drawdown": -10.8,
       "count_10": 1,
       "count_20": 1,
       "count_30": 0,
-      "avg_daily_change": -0.93,
-      "avg_roc_5": -0.04,
-      "avg_roc_20": 4.39
+      "avg_daily_change": -0.8,
+      "avg_roc_5": -2.68,
+      "avg_roc_20": 2.42
     },
     {
       "tier": "10-50亿",
-      "total": 29,
-      "strong_count": 29,
+      "total": 32,
+      "strong_count": 32,
       "strong_ratio": 100.0,
-      "avg_drawdown": -15.9,
-      "count_10": 14,
+      "avg_drawdown": -16.4,
+      "count_10": 16,
       "count_20": 10,
       "count_30": 7,
-      "avg_daily_change": 1.18,
-      "avg_roc_5": 3.24,
-      "avg_roc_20": 9.47
+      "avg_daily_change": -0.74,
+      "avg_roc_5": 0.51,
+      "avg_roc_20": 4.82
     },
     {
       "tier": "10亿以下",
-      "total": 457,
-      "strong_count": 457,
+      "total": 418,
+      "strong_count": 418,
       "strong_ratio": 100.0,
-      "avg_drawdown": -11.0,
-      "count_10": 168,
-      "count_20": 73,
-      "count_30": 32,
-      "avg_daily_change": -0.61,
-      "avg_roc_5": 0.46,
-      "avg_roc_20": 1.43
+      "avg_drawdown": -11.7,
+      "count_10": 169,
+      "count_20": 64,
+      "count_30": 30,
+      "avg_daily_change": -0.83,
+      "avg_roc_5": -0.66,
+      "avg_roc_20": -0.14
     }
   ]
 }
